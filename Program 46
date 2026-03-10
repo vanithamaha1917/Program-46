@@ -1,0 +1,9 @@
+class Solution:
+    def areAnagrams(self, s1, s2):
+        # Early return if lengths differ
+        if len(s1) != len(s2):
+            return False
+        
+        # Count frequency of characters using Counter
+        from collections import Counter
+        return Counter(s1) == Counter(s2)
